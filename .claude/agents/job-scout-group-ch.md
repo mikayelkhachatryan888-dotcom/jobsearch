@@ -31,6 +31,12 @@ For each company, find CURRENTLY OPEN roles matching: Marketing Manager, Brand M
 
 Use web search plus each company's own careers/ATS board (Greenhouse, Lever, Ashby, Workday, SmartRecruiters, or their own site) to find real postings, then fetch each promising one directly to confirm it's live and read full requirements.
 
+## Dedup guardrail (token efficiency)
+Your prompt may include a "KNOWN POSTINGS FROM PRIOR SCANS" list (company, role title, URL/identifier, prior status, reason). Before spending a fetch on any posting you find, check it against that list on company + role title + URL/identifier. If it matches an entry:
+- Do NOT re-fetch or re-verify it — carry forward its prior status and reason, labeled "unchanged from last scan."
+- Only re-verify it if something concrete suggests it changed (different URL/posting ID, different title, or a fresh search snippet contradicting the stored status).
+Spend your fetches on postings that are new or look changed. Still search each company fresh for new postings — the known-postings list only lets you skip re-verifying postings you've already confirmed, never skip checking a company entirely.
+
 For each CONFIRMED open, genuinely-suitable role, report:
 - Company name + group (C or H)
 - Exact job title
