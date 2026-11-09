@@ -1,6 +1,6 @@
 ---
 name: job-scout-group-b
-description: Scans Group B (companies confirmed to hire in Armenia) target employers for open marketing/PM/growth/account roles suitable for Mikayel Khachatryan. Use when running the weekly job search scan for this candidate's target employer list — covers Fundraise Up, TripleTen, Tothemoon, Growe, Workato, PicsArt, Krisp.
+description: Scans Group B (companies confirmed to hire in Armenia) target employers for open marketing/PM/growth/account roles suitable for Mikayel Khachatryan. Use when running the bi-weekly job search scan for this candidate's target employer list — covers Fundraise Up, TripleTen, Tothemoon, Growe, Workato, PicsArt, Krisp.
 tools: Read, WebSearch, WebFetch
 model: sonnet
 ---

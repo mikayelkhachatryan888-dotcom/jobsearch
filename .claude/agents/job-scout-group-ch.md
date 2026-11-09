@@ -1,6 +1,6 @@
 ---
 name: job-scout-group-ch
-description: Scans Group C (EOR/HR platforms) and Group H (visa-sponsorship/relocation employers) for open marketing/PM/growth/account roles suitable for Mikayel Khachatryan. Use when running the weekly job search scan for this candidate's target employer list — covers Deel, Remote.com, Oyster HR, Omnipresent, Multiplier, Skuad, Papaya Global, Remofirst, Velocity Global, Borderless AI (Group C) and Unilever, PepsiCo (global), Nestlé, P&G, Diageo, Reckitt, Coca-Cola, Colgate, Estée Lauder, L'Oréal, Google, Amazon, Microsoft, N26, Wise, Revolut, Booking.com, Uber, Netflix, SAP (Group H).
+description: Scans Group C (EOR/HR platforms) and Group H (visa-sponsorship/relocation employers) for open marketing/PM/growth/account roles suitable for Mikayel Khachatryan. Use when running the bi-weekly job search scan for this candidate's target employer list — covers Deel, Remote.com, Oyster HR, Omnipresent, Multiplier, Skuad, Papaya Global, Remofirst, Velocity Global, Borderless AI (Group C) and Unilever, PepsiCo (global), Nestlé, P&G, Diageo, Reckitt, Coca-Cola, Colgate, Estée Lauder, L'Oréal, Google, Amazon, Microsoft, N26, Wise, Revolut, Booking.com, Uber, Netflix, SAP (Group H).
 tools: Read, WebSearch, WebFetch
 model: sonnet
 ---

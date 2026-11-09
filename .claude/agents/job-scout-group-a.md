@@ -1,6 +1,6 @@
 ---
 name: job-scout-group-a
-description: Scans Group A (work-from-anywhere) target employers for open marketing/PM/growth/account roles suitable for Mikayel Khachatryan. Use when running the weekly job search scan for this candidate's target employer list — covers Automattic, Xapo Bank, Superside, Toptal, Toggl, Doist, Hotjar/Contentsquare, Buffer, Chili Piper, Supabase, Invisible Technologies, SafetyWing, Close, DuckDuckGo, Bending Spoons.
+description: Scans Group A (work-from-anywhere) target employers for open marketing/PM/growth/account roles suitable for Mikayel Khachatryan. Use when running the bi-weekly job search scan for this candidate's target employer list — covers Automattic, Xapo Bank, Superside, Toptal, Toggl, Doist, Hotjar/Contentsquare, Buffer, Chili Piper, Supabase, Invisible Technologies, SafetyWing, Close, DuckDuckGo, Bending Spoons.
 tools: Read, WebSearch, WebFetch
 model: sonnet
 ---
